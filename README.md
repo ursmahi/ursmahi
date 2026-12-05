@@ -25,11 +25,11 @@ A Telegram bot that sends you ringtones for any song or movie you name. Running 
 ## Latest from the Selzix blog
 
 <!-- BLOG-POST-LIST:START -->
-- [Channel manager or iCal sync? What a homestay in India actually needs](https://selzix.com/blog/channel-manager-vs-ical-homestay)
-- [How to get direct bookings as an Airbnb host in India, within the rules](https://selzix.com/blog/get-direct-bookings-airbnb-host)
-- [Airbnb vs Booking.com vs MakeMyTrip &lpar;and Agoda&rpar; for homestay hosts in India](https://selzix.com/blog/airbnb-vs-booking-com-vs-makemytrip-for-hosts)
-- [How to become an Airbnb host in India &lpar;2026&rpar;: rules, payouts, bookings](https://selzix.com/blog/how-to-become-airbnb-host-india)
-- [Airbnb Host Fees in India &lpar;2026&rpar;: What You Pay on Every Booking](https://selzix.com/blog/airbnb-host-fees-india)
+- [Homestay registration in Rajasthan: fees, rules and documents](https://selzix.com/blog/homestay-registration-rajasthan)
+- [Homestay registration in Sikkim: fees, rules and documents](https://selzix.com/blog/homestay-registration-sikkim)
+- [Homestay registration in Meghalaya: fees, rules and documents](https://selzix.com/blog/homestay-registration-meghalaya)
+- [Homestay registration in Odisha: fees, rules and documents](https://selzix.com/blog/homestay-registration-odisha)
+- [Homestay registration in Ladakh: fees, rules and documents](https://selzix.com/blog/homestay-registration-ladakh)
 <!-- BLOG-POST-LIST:END -->
 
 <picture>
